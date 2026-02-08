@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Business Card</string>
+
+    <string name="full_name">Max Developer</string>
+    <string name="job_title">Frontend Developer</string>
+    <string name="group_info">Group Б23-191-3</string>
+
+    <string name="phone_number">+7 (901) 471-95-75</string>
+    <string name="telegram_handle">/@Maxim_Bars</string>
+    <string name="email_address">https://front-craft.ru/</string>
+
+    <string name="logo_description">Profile logo</string>
+    <string name="phone_icon_description">Phone icon</string>
+    <string name="telegram_icon_description">Telegram icon</string>
+    <string name="email_icon_description">Email icon</string>
+</resources>

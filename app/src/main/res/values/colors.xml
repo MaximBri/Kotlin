@@ -7,4 +7,21 @@
     <color name="teal_700">#FF018786</color>
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
+
+    <!-- Card colors -->
+    <color name="primary_green">#3DDC84</color>
+    <color name="primary_green_dark">#00A956</color>
+    <color name="dark_blue">#073042</color>
+
+    <color name="background_light">#D4E9D7</color>
+    <color name="background_dark">#1A1C1E</color>
+
+    <color name="surface_light">#FFFFFF</color>
+    <color name="surface_dark">#2D2D2D</color>
+
+    <color name="text_primary">#1C1B1F</color>
+    <color name="text_secondary">#006D3B</color>
+    <color name="text_on_dark">#FFFFFF</color>
+
+    <color name="icon_tint">#006D3B</color>
 </resources>

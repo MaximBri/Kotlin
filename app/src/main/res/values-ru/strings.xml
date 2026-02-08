@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Визитка</string>
+
+    <string name="full_name">Макс Разработчик</string>
+    <string name="job_title">Frontend Разработчик</string>
+    <string name="group_info">Группа Б23-191-3</string>
+
+    <string name="phone_number">+7 (901) 471-95-75</string>
+    <string name="telegram_handle">/@Maxim_Bars</string>
+    <string name="email_address">https://front-craft.ru/</string>
+
+    <string name="logo_description">Логотип профиля</string>
+    <string name="phone_icon_description">Иконка телефона</string>
+    <string name="telegram_icon_description">Иконка Telegram</string>
+    <string name="email_icon_description">Иконка электронной почты</string>
+</resources>
